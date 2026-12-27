@@ -11,6 +11,9 @@ Security researcher focused on bug bounty programs, smart contract review, and w
 ### Leeway, Break Leeway Round 1, December 2026
 First place, 316 points, ahead of second place on 145. Nineteen reports scored (1 Critical, 1 High, 6 Medium, 11 Low), and the 1,750,000 $LEEWAY first prize has been paid. The Leeway team noted that a large part of what shipped in leeway-mcp 1.5.4 came from these findings, with credit on the advisories when they are published. Finding details are withheld until then.
 
+### Boing Network, December 2026
+Medium finding reported privately through a GitHub security advisory, confirmed by the maintainer, and fixed in testnet-v0.1.39. The advisory, [GHSA-893c-c79q-pfhp](https://github.com/Boing-Network/boing.network/security/advisories/GHSA-893c-c79q-pfhp), "Account proof queries can delay node operations", was published on 27 December 2026. A reward of 20,000 BOING was approved, to be credited at mainnet beta launch.
+
 ### SorriSystems vouchd, Wave 1 closed beta, December 2026
 First paid bug bounty. Two P1 findings, [#67](https://github.com/SorriSystems/vouchd/issues/67) and [#69](https://github.com/SorriSystems/vouchd/issues/69), were fixed and paid in Wave 1. Paid 1.05 SOL in total across Wave 1 and the second round.
 
